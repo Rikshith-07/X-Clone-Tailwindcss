@@ -1,4 +1,4 @@
-🧾 README.md
+
 # X Clone (Tailwind CSS)
 
 A front-end clone of **Twitter (X)** built using **HTML**, **CSS**, and **Tailwind CSS**.  
@@ -18,7 +18,6 @@ This project replicates the modern Twitter UI to practice responsive layouts, Ta
 ## 🛠️ Tech Stack
 - **HTML5**
 - **Tailwind CSS**
-- **JavaScript (optional for interactions)**
 
 ---
 
@@ -54,14 +53,6 @@ Open in VS Code
 
 code .
 
-
-Run Live Server (Optional)
-If you have the VS Code “Live Server” extension installed, click Go Live to preview your site.
-
-📸 Preview
-
-(Add a screenshot or GIF of your project UI here)
-
 🧠 Learning Takeaways
 
 Practiced Tailwind CSS utility classes
@@ -84,4 +75,3 @@ This project is open-source and available under the MIT License
 
 ---
 
-Would you like me to include a **Live Demo section** (for when you deploy it on GitHub Pages or Vercel)?
